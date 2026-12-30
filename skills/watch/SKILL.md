@@ -1,6 +1,6 @@
 ---
 name: watch
-description: "מה יש לראות - פעם בשבוע"
+description: "מה יש לראות - רק כשקוראים לו"
 ---
 
 # /watch - מה יש לראות

@@ -1,6 +1,6 @@
 ---
 name: today
-description: "הלוז שלי - פעם בשבוע"
+description: "הלוז שלי - בהודעת הבוקר"
 ---
 
 # /today - הלוז שלי

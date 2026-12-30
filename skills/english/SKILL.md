@@ -1,6 +1,6 @@
 ---
 name: english
-description: "אנגלית יומית - פעם בשבוע"
+description: "אנגלית יומית - בהודעת הבוקר"
 ---
 
 # /english - אנגלית יומית

@@ -1,6 +1,6 @@
 ---
 name: weather
-description: "מזג אוויר - פעם בשבוע"
+description: "מזג אוויר - בהודעת הבוקר"
 ---
 
 # /weather - מזג אוויר
